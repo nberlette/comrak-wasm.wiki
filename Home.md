@@ -1,12 +1,10 @@
-Welcome to the comrak-wasm wiki! This section of the repository is intended to serve as "living" documentation that grows and evolves with the project over time. This is a public wiki, and a perpetual work-in-progress. Contributions from users like you are **warmly welcomed**.
+Welcome to the [`comrak-wasm`] wiki! This Wiki is intended to serve as "living" documentation that grows and evolves with the project over time. This public wiki – a perpetual work-in-progress – warmly welcomes contributions from users like you are **warmly welcomed**.
 
-## Usage
-
-### Install
+## Install
 
 This project is dual-published to [JSR] and [NPM] for maximum reach and usability.
 
-#### NPM
+### [NPM]
 
 ```bash
 deno add npm:comrak
@@ -28,7 +26,7 @@ bun add comrak
 npm i comrak
 ```
 
-#### JSR
+### [JSR]
 
 ```bash
 deno add jsr:@nick/comrak
